@@ -11,7 +11,8 @@ performance indicators to support data-driven decision-making.
 
 ## Dashboard Preview
 
-![Superstore Sales and Profit Dashboard](images/dashboard-preview.png)
+<img width="797" height="492" alt="Dashboard" src="https://github.com/user-attachments/assets/89567404-2c87-4024-b78a-150f445531c7" />
+
 
 ## Key Performance Indicators (KPIs)
 
